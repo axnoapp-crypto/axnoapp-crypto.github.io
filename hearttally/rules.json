@@ -1,0 +1,122 @@
+{
+  "_읽을것": [
+    "유형 E 공장 앱의 기준표 — 줄(items)·칸·상수(consts)가 하나라도 빠지면 앱이 표 전체를 버리고 앱에 든 값을 쓴다(통째로 받거나 통째로 버린다)",
+    "updatedAt 은 화면의 「기준 YYYY-MM-DD」 로 그대로 뜬다 — 값을 고치면 날짜도 고친다",
+    "음수·글자는 안 된다"
+  ],
+  "version": 1,
+  "updatedAt": "2026-11-29",
+  "items": {
+    "classic": {
+      "heart": 1,
+      "queen": 13,
+      "diamond": 0,
+      "king": 0,
+      "ace": 0,
+      "moon_self": 0,
+      "moon_others": 26,
+      "end_at": 100
+    },
+    "moon_minus": {
+      "heart": 1,
+      "queen": 13,
+      "diamond": 0,
+      "king": 0,
+      "ace": 0,
+      "moon_self": 26,
+      "moon_others": 0,
+      "end_at": 100
+    },
+    "to_fifty": {
+      "heart": 1,
+      "queen": 13,
+      "diamond": 0,
+      "king": 0,
+      "ace": 0,
+      "moon_self": 0,
+      "moon_others": 26,
+      "end_at": 50
+    },
+    "three_hand": {
+      "heart": 1,
+      "queen": 13,
+      "diamond": 0,
+      "king": 0,
+      "ace": 0,
+      "moon_self": 0,
+      "moon_others": 26,
+      "end_at": 100
+    },
+    "five_hand": {
+      "heart": 1,
+      "queen": 13,
+      "diamond": 0,
+      "king": 0,
+      "ace": 0,
+      "moon_self": 0,
+      "moon_others": 26,
+      "end_at": 100
+    },
+    "six_hand": {
+      "heart": 1,
+      "queen": 13,
+      "diamond": 0,
+      "king": 0,
+      "ace": 0,
+      "moon_self": 0,
+      "moon_others": 26,
+      "end_at": 100
+    },
+    "partners": {
+      "heart": 1,
+      "queen": 13,
+      "diamond": 0,
+      "king": 0,
+      "ace": 0,
+      "moon_self": 0,
+      "moon_others": 52,
+      "end_at": 100
+    },
+    "omnibus": {
+      "heart": 1,
+      "queen": 13,
+      "diamond": 10,
+      "king": 0,
+      "ace": 0,
+      "moon_self": 26,
+      "moon_others": 0,
+      "end_at": 100
+    },
+    "jack_rule": {
+      "heart": 1,
+      "queen": 13,
+      "diamond": 10,
+      "king": 0,
+      "ace": 0,
+      "moon_self": 26,
+      "moon_others": 0,
+      "end_at": 100
+    },
+    "black_maria": {
+      "heart": 1,
+      "queen": 13,
+      "diamond": 0,
+      "king": 10,
+      "ace": 7,
+      "moon_self": 43,
+      "moon_others": 0,
+      "end_at": 100
+    },
+    "domino": {
+      "heart": 1,
+      "queen": 0,
+      "diamond": 0,
+      "king": 0,
+      "ace": 0,
+      "moon_self": 0,
+      "moon_others": 0,
+      "end_at": 31
+    }
+  },
+  "consts": {}
+}
