@@ -1,0 +1,112 @@
+{
+  "_읽을것": [
+    "유형 E 공장 앱의 기준표 — 줄(items)·칸·상수(consts)가 하나라도 빠지면 앱이 표 전체를 버리고 앱에 든 값을 쓴다(통째로 받거나 통째로 버린다)",
+    "updatedAt 은 화면의 「기준 YYYY-MM-DD」 로 그대로 뜬다 — 값을 고치면 날짜도 고친다",
+    "음수·글자는 안 된다"
+  ],
+  "version": 1,
+  "updatedAt": "2026-11-29",
+  "items": {
+    "us_classic": {
+      "full": 25,
+      "small": 30,
+      "large": 40,
+      "five": 50,
+      "extra": 100,
+      "bonus_at": 63,
+      "bonus": 35,
+      "mult": 1
+    },
+    "german_block": {
+      "full": 25,
+      "small": 30,
+      "large": 40,
+      "five": 50,
+      "extra": 50,
+      "bonus_at": 63,
+      "bonus": 35,
+      "mult": 1
+    },
+    "nordic_yatzy": {
+      "full": 0,
+      "small": 15,
+      "large": 20,
+      "five": 50,
+      "extra": 0,
+      "bonus_at": 63,
+      "bonus": 50,
+      "mult": 1
+    },
+    "forced_yatzy": {
+      "full": 0,
+      "small": 15,
+      "large": 20,
+      "five": 50,
+      "extra": 0,
+      "bonus_at": 42,
+      "bonus": 50,
+      "mult": 1
+    },
+    "maxi_yatzy": {
+      "full": 0,
+      "small": 15,
+      "large": 20,
+      "five": 100,
+      "extra": 0,
+      "bonus_at": 84,
+      "bonus": 100,
+      "mult": 1
+    },
+    "yacht_1938": {
+      "full": 0,
+      "small": 30,
+      "large": 30,
+      "five": 50,
+      "extra": 0,
+      "bonus_at": 0,
+      "bonus": 0,
+      "mult": 1
+    },
+    "pasch_east": {
+      "full": 0,
+      "small": 15,
+      "large": 20,
+      "five": 50,
+      "extra": 0,
+      "bonus_at": 63,
+      "bonus": 50,
+      "mult": 1
+    },
+    "triple_one": {
+      "full": 25,
+      "small": 30,
+      "large": 40,
+      "five": 50,
+      "extra": 100,
+      "bonus_at": 63,
+      "bonus": 35,
+      "mult": 1
+    },
+    "triple_two": {
+      "full": 25,
+      "small": 30,
+      "large": 40,
+      "five": 50,
+      "extra": 100,
+      "bonus_at": 63,
+      "bonus": 35,
+      "mult": 2
+    },
+    "triple_three": {
+      "full": 25,
+      "small": 30,
+      "large": 40,
+      "five": 50,
+      "extra": 100,
+      "bonus_at": 63,
+      "bonus": 35,
+      "mult": 3
+    }
+  },
+  "consts": {}
+}
