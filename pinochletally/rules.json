@@ -1,0 +1,72 @@
+{
+  "_읽을것": [
+    "유형 E 공장 앱의 기준표 — 줄(items)·칸·상수(consts)가 하나라도 빠지면 앱이 표 전체를 버리고 앱에 든 값을 쓴다(통째로 받거나 통째로 버린다)",
+    "updatedAt 은 화면의 「기준 YYYY-MM-DD」 로 그대로 뜬다 — 값을 고치면 날짜도 고친다",
+    "음수·글자는 안 된다"
+  ],
+  "version": 1,
+  "updatedAt": "2026-11-25",
+  "items": {
+    "two_1000": {
+      "all": 250,
+      "last": 10,
+      "target": 1000,
+      "minbid": 0
+    },
+    "two_1250": {
+      "all": 250,
+      "last": 10,
+      "target": 1250,
+      "minbid": 0
+    },
+    "two_1500": {
+      "all": 250,
+      "last": 10,
+      "target": 1500,
+      "minbid": 0
+    },
+    "four_classic": {
+      "all": 250,
+      "last": 10,
+      "target": 1000,
+      "minbid": 150
+    },
+    "four_tenfive": {
+      "all": 250,
+      "last": 10,
+      "target": 1000,
+      "minbid": 150
+    },
+    "four_counters": {
+      "all": 250,
+      "last": 10,
+      "target": 1000,
+      "minbid": 150
+    },
+    "four_1500": {
+      "all": 250,
+      "last": 10,
+      "target": 1500,
+      "minbid": 150
+    },
+    "online_250": {
+      "all": 250,
+      "last": 10,
+      "target": 1500,
+      "minbid": 250
+    },
+    "auction_4": {
+      "all": 250,
+      "last": 10,
+      "target": 1000,
+      "minbid": 250
+    },
+    "check_1000": {
+      "all": 250,
+      "last": 10,
+      "target": 1000,
+      "minbid": 0
+    }
+  },
+  "consts": {}
+}
