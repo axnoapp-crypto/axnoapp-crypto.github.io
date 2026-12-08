@@ -1,0 +1,108 @@
+{
+  "_읽을것": [
+    "유형 E 공장 앱의 기준표 — 줄(items)·칸·상수(consts)가 하나라도 빠지면 앱이 표 전체를 버리고 앱에 든 값을 쓴다(통째로 받거나 통째로 버린다)",
+    "updatedAt 은 화면의 「기준 YYYY-MM-DD」 로 그대로 뜬다 — 값을 고치면 날짜도 고친다",
+    "음수·글자는 안 된다"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-06",
+  "items": {
+    "casi_red": {
+      "w_aroma": 1,
+      "w_color": 1,
+      "w_body": 1,
+      "w_taste": 1,
+      "w_heat": 0,
+      "w_after": 1
+    },
+    "ics_red": {
+      "w_aroma": 1,
+      "w_color": 1,
+      "w_body": 2,
+      "w_taste": 1,
+      "w_heat": 1,
+      "w_after": 0
+    },
+    "ics_verde": {
+      "w_aroma": 1,
+      "w_color": 1,
+      "w_body": 2,
+      "w_taste": 1,
+      "w_heat": 1,
+      "w_after": 0
+    },
+    "ics_homestyle": {
+      "w_aroma": 1,
+      "w_color": 1,
+      "w_body": 2,
+      "w_taste": 1,
+      "w_heat": 1,
+      "w_after": 0
+    },
+    "ics_veggie": {
+      "w_aroma": 1,
+      "w_color": 1,
+      "w_body": 2,
+      "w_taste": 1,
+      "w_heat": 1,
+      "w_after": 0
+    },
+    "ilstu_five": {
+      "w_aroma": 1,
+      "w_color": 1,
+      "w_body": 1,
+      "w_taste": 1,
+      "w_heat": 0,
+      "w_after": 1
+    },
+    "office_four": {
+      "w_aroma": 1,
+      "w_color": 1,
+      "w_body": 1,
+      "w_taste": 1,
+      "w_heat": 0,
+      "w_after": 0
+    },
+    "potluck_three": {
+      "w_aroma": 0,
+      "w_color": 1,
+      "w_body": 0,
+      "w_taste": 1,
+      "w_heat": 1,
+      "w_after": 0
+    },
+    "taste_double": {
+      "w_aroma": 1,
+      "w_color": 1,
+      "w_body": 1,
+      "w_taste": 2,
+      "w_heat": 1,
+      "w_after": 1
+    },
+    "kids_table": {
+      "w_aroma": 0,
+      "w_color": 1,
+      "w_body": 0,
+      "w_taste": 2,
+      "w_heat": 0,
+      "w_after": 0
+    },
+    "heat_lovers": {
+      "w_aroma": 0,
+      "w_color": 0,
+      "w_body": 0,
+      "w_taste": 2,
+      "w_heat": 2,
+      "w_after": 1
+    },
+    "white_chili": {
+      "w_aroma": 1,
+      "w_color": 0,
+      "w_body": 1,
+      "w_taste": 1,
+      "w_heat": 1,
+      "w_after": 1
+    }
+  },
+  "consts": {}
+}
