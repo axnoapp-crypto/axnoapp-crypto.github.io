@@ -1,0 +1,88 @@
+{
+  "_읽을것": [
+    "유형 E 공장 앱의 기준표 — 줄(items)·칸·상수(consts)가 하나라도 빠지면 앱이 표 전체를 버리고 앱에 든 값을 쓴다(통째로 받거나 통째로 버린다)",
+    "updatedAt 은 화면의 「기준 YYYY-MM-DD」 로 그대로 뜬다 — 값을 고치면 날짜도 고친다",
+    "음수·글자는 안 된다"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-14",
+  "items": {
+    "kanreki": {
+      "age": 61,
+      "kazoe": 1
+    },
+    "ryokuju": {
+      "age": 66,
+      "kazoe": 1
+    },
+    "koki": {
+      "age": 70,
+      "kazoe": 1
+    },
+    "kiju": {
+      "age": 77,
+      "kazoe": 1
+    },
+    "sanju": {
+      "age": 80,
+      "kazoe": 1
+    },
+    "beiju": {
+      "age": 88,
+      "kazoe": 1
+    },
+    "sotsuju": {
+      "age": 90,
+      "kazoe": 1
+    },
+    "hakuju": {
+      "age": 99,
+      "kazoe": 1
+    },
+    "momoju": {
+      "age": 100,
+      "kazoe": 1
+    },
+    "chaju": {
+      "age": 108,
+      "kazoe": 1
+    },
+    "koju": {
+      "age": 111,
+      "kazoe": 1
+    },
+    "kanreki_m": {
+      "age": 60,
+      "kazoe": 0
+    },
+    "ryokuju_m": {
+      "age": 65,
+      "kazoe": 0
+    },
+    "koki_m": {
+      "age": 70,
+      "kazoe": 0
+    },
+    "kiju_m": {
+      "age": 77,
+      "kazoe": 0
+    },
+    "sanju_m": {
+      "age": 80,
+      "kazoe": 0
+    },
+    "beiju_m": {
+      "age": 88,
+      "kazoe": 0
+    },
+    "sotsuju_m": {
+      "age": 90,
+      "kazoe": 0
+    },
+    "hakuju_m": {
+      "age": 99,
+      "kazoe": 0
+    }
+  },
+  "consts": {}
+}
