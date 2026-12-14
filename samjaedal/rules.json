@@ -1,0 +1,48 @@
+{
+  "_읽을것": [
+    "유형 E 공장 앱의 기준표 — 줄(items)·칸·상수(consts)가 하나라도 빠지면 앱이 표 전체를 버리고 앱에 든 값을 쓴다(통째로 받거나 통째로 버린다)",
+    "updatedAt 은 화면의 「기준 YYYY-MM-DD」 로 그대로 뜬다 — 값을 고치면 날짜도 고친다",
+    "음수·글자는 안 된다"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-14",
+  "items": {
+    "jwi": {
+      "first": 2022
+    },
+    "so": {
+      "first": 2031
+    },
+    "beom": {
+      "first": 2028
+    },
+    "tokki": {
+      "first": 2025
+    },
+    "yong": {
+      "first": 2022
+    },
+    "baem": {
+      "first": 2031
+    },
+    "mal": {
+      "first": 2028
+    },
+    "yang": {
+      "first": 2025
+    },
+    "wonsungi": {
+      "first": 2022
+    },
+    "dak": {
+      "first": 2031
+    },
+    "gae": {
+      "first": 2028
+    },
+    "dwaeji": {
+      "first": 2025
+    }
+  },
+  "consts": {}
+}
