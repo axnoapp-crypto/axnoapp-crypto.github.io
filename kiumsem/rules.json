@@ -1,0 +1,51 @@
+{
+  "_읽을것": [
+    "유형 E 공장 앱의 기준표 — 줄(items)·칸·상수(consts)가 하나라도 빠지면 앱이 표 전체를 버리고 앱에 든 값을 쓴다(통째로 받거나 통째로 버린다)",
+    "updatedAt 은 화면의 「기준 YYYY-MM-DD」 로 그대로 뜬다 — 값을 고치면 날짜도 고친다",
+    "음수·글자는 안 된다"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-18",
+  "items": {
+    "meso_enh": {
+      "scale": 10000
+    },
+    "meso_pot": {
+      "scale": 10000
+    },
+    "meso_relic": {
+      "scale": 10000
+    },
+    "meso_trail": {
+      "scale": 10000
+    },
+    "red_dia": {
+      "scale": 1
+    },
+    "weapon_tk": {
+      "scale": 1
+    },
+    "ally_tk": {
+      "scale": 1
+    },
+    "cube": {
+      "scale": 1
+    },
+    "stone": {
+      "scale": 1
+    },
+    "dungeon_tk": {
+      "scale": 1
+    },
+    "hero_token": {
+      "scale": 1
+    },
+    "arena_coin": {
+      "scale": 1
+    },
+    "pet_time": {
+      "scale": 1
+    }
+  },
+  "consts": {}
+}
