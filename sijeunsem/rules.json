@@ -1,0 +1,51 @@
+{
+  "_읽을것": [
+    "유형 E 공장 앱의 기준표 — 줄(items)·칸·상수(consts)가 하나라도 빠지면 앱이 표 전체를 버리고 앱에 든 값을 쓴다(통째로 받거나 통째로 버린다)",
+    "updatedAt 은 화면의 「기준 YYYY-MM-DD」 로 그대로 뜬다 — 값을 고치면 날짜도 고친다",
+    "음수·글자는 안 된다"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-19",
+  "items": {
+    "lv10": {
+      "target": 10
+    },
+    "lv25": {
+      "target": 25
+    },
+    "lv40": {
+      "target": 40
+    },
+    "half50": {
+      "target": 50
+    },
+    "mini50": {
+      "target": 50
+    },
+    "lv60": {
+      "target": 60
+    },
+    "mini70": {
+      "target": 70
+    },
+    "lv80": {
+      "target": 80
+    },
+    "bp100": {
+      "target": 100
+    },
+    "lv130": {
+      "target": 130
+    },
+    "lv150": {
+      "target": 150
+    },
+    "bonus200": {
+      "target": 200
+    }
+  },
+  "consts": {
+    "lvl_xp": 80000,
+    "quest_xp": 20000
+  }
+}
